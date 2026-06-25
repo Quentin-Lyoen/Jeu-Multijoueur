@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Steve.io</title>
+  <link rel="icon" href="images/steve.jpg">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/main.css">
+  <script src="build/main.bundle.js" defer></script>
+</head>
+<body>
+  <p class="position-absolute text-center text-white vw-100" id="title">STEVE.IO</p>
+  <canvas class="game" width="2000" height="2000">
+</canvas>
+
+  <div class="game-stats text-white position-fixed">
+    <h1 class="pseudo">Player</h1>
+    <h4 class="score">score: ???</h4>
+    <h4 class="temps">0:00 min</h4>
+    <table class="gameScores">
+      <thead>
+        <tr>
+          <th scope="col">#</th>
+          <th scope="col">NOM</th>
+          <th scope="col">SCORE</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">1</th>
+          <td>UNKNOWN</td>
+          <td>???</td>
+        </tr>
+    </table>
+  </div>
+
+  <div id="authent" class="active">
+    <div class="container d-flex justify-content-center align-items-center vh-100">
+      <div style="width:auto" class="card h-50 col-6 col-sm-4 col-md-4 p-4 shadow-lg rounded-3 text-center d-flex flex-column">
+        <h1 class="mb-5">NOUVELLE PARTIE</h1>
+        <form action="" method="post" class="flex-grow-1 d-flex flex-column authent-form">
+          <div class="mb-3 text-start">
+            <label for="loginInput" class="form-label fw-semibold">Nom</label>
+            <input id="loginInput" name="login" type="text" class="form-control" placeholder="Entrer votre nom" required>
+          </div>
+          <div class="mb-3 text-start">
+            <label for="avatar-selector" class="form-label fw-semibold">Avatar</label>
+            <div class="avatar-selector d-flex">
+              <button class="steve-button border-0 mx-1"><img src="images/steve.jpg" alt="Steve" id="steve"></button>
+              <button class="alex-button border-0 mx-1"><img src="images/alex.jpg" alt="Alex" id="alex"></button>
+              <button class="villageois-button border-0 mx-1"><img src="images/villageois.png" alt="Villageois" id="villageois"></button>
+              <button class="vache-button border-0 mx-1"><img src="images/vache.png" alt="Vache" id="vache"></button>
+              <button class="cochon-button border-0 mx-1"><img src="images/cochon.jpg" alt="Cochon" id="cochon"></button>
+              <button class="mouton-button border-0 mx-1"><img src="images/mouton.png" alt="Mouton" id="mouton"></button>
+              <button class="abeille-button border-0 mx-1"><img src="images/abeille.jpg" alt="Abeille" id="abeille"></button>
+            </div>
+          </div>
+          <button type="submit" class="btn text-white w-100 fw-bold mt-auto">JOUER</button>
+        </form>
+        <button type="submit" id="bScore" class="btn text-white w-100 fw-bold mt-auto">SCOREBOARD</button>
+        <button type="submit" id="bCredit" class="btn text-white w-100 fw-bold mt-auto">CREDIT</button>
+      </div>
+    </div>
+  </div>
+
+
+  <div id="rejouer">
+    <div class="container d-flex justify-content-center align-items-center vh-100">
+      <div style="width:auto" class="card h-50 col-6 col-sm-4 col-md-4 p-4 shadow-lg rounded-3 text-center d-flex flex-column">
+        <h1 class="mb-5">PARTIE TERMINÉE</h1>
+        <h3 id="time-stat" class="mb-2 text-danger">Vous avez survécu ?? minutes</h3>
+        <h3 id="food-stat" class="mb-2 text-danger">Avec ??? nourritures mangés</h3>
+
+        <button type="submit" class="btn text-white w-100 fw-bold mt-auto" id="bRejouer">REJOUER</button>
+      </div>
+    </div>
+  </div>
+
+
+  <div id="classement">
+    <div class="container d-flex justify-content-center align-items-center vh-100">
+      <div class="card h-50 col-6 col-sm-4 col-md-4 p-4 shadow-lg rounded-3 text-center d-flex flex-column">
+        <h1 class="mb-5">CLASSEMENT</h1>
+
+        <table class="table">
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">NOM</th>
+              <th scope="col">SCORE</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">1</th>
+              <td>UNKNOWN</td>
+              <td>???</td>
+            </tr>
+            <tr>
+              <th scope="row">2</th>
+              <td>UNKNOWN</td>
+              <td>???</td>
+            </tr>
+            <tr>
+              <th scope="row">3</th>
+              <td>UNKNOWN</td>
+              <td>???</td>
+            </tr>
+            <tr>
+              <th scope="row">4</th>
+              <td>UNKNOWN</td>
+              <td>???</td>
+            </tr>
+            <tr>
+              <th scope="row">5</th>
+              <td>UNKNOWN</td>
+              <td>???</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <button class="btn text-white w-100 fw-bold mt-auto">RETOUR</button>
+    </div>
+  </div>
+  </div>
+
+
+
+  <div id="credit">
+    <div class="container d-flex justify-content-center align-items-center vh-100">
+      <div style="width:auto" class="card h-50 col-6 col-sm-4 col-md-4 p-4 shadow-lg rounded-3 text-center d-flex flex-column">
+        <h1 class="mb-5">CRÉDITS</h1>
+
+        <table class="table">
+          <tbody>
+            <tr>
+              <td>FANTUZ CHROBOT<br>Léo<br>Groupe H</td>
+              <td>Fan de:<br>Rocket League</td>
+              <td>Participation:<br>100%</td>
+            </tr>
+            <tr>
+              <td>LECOCQ<br>Dylan<br>Groupe H</td>
+              <td>Fan de:<br>Minecraft</td>
+              <td>Participation:<br>100%</td>
+            </tr>
+            <tr>
+              <td>LYOEN<br>Quentin<br>Groupe H</td>
+              <td>Fan de:<br>Minecraft</td>
+              <td>Participation:<br>100%</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <button class="btn text-white w-100 fw-bold mt-auto">RETOUR</button>
+    </div>
+  </div>
+</body>
+</html>

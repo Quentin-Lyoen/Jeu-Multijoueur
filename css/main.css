@@ -1,0 +1,88 @@
+@font-face {
+	font-family: MinecraftRegular;
+	src: url(fonts/MinecraftRegular-Bmg3.otf);
+}
+
+*{
+	font-family: MinecraftRegular;
+}
+
+body{
+	background-image: url(/images/bedrock.jpg);
+	height: 100%;
+	width: 100%;
+}
+
+.avatar-selector button{
+	width: 40px;
+	height: 40px;
+	padding: 0;
+}
+
+
+body > div:not(.active) {
+	display: none;
+}
+
+.avatar-selector button img{
+	width: 100%;
+}
+
+#title{
+	font-size: 100px;
+}
+
+.active{
+	display: block;
+}
+
+.game {
+	background: none;
+	border: 3px dashed #000;
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+}
+
+
+.game-stats{
+	display: none;
+	right: 0;
+}
+
+
+.gameScores{
+	position: fixed;
+	bottom: 0;
+	right: 5px;
+	background-color: black;
+}
+
+.gameScores thead tr{
+	color: blue;
+}
+
+.gameScores thead tr{
+	color: blue;
+}
+
+.gameScores tbody tr:first-child{
+	color: gold;
+}
+
+.gameScores tbody tr:nth-child(2){
+	color: silver;
+}
+
+.gameScores tbody tr:nth-child(3){
+	color: brown;
+}
+
+
+.btn{
+	background-image: url(../images/MC_Button.png);
+	background-size: 100%;
+	margin: 5px;
+}
